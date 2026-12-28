@@ -6,7 +6,7 @@ requires-python = "==3.12.*"
 dependencies = [
     "fastmcp==4.1.4",
     "httpx2==2.13.1",
-    "mcp==2.3.0",
+    "mcp==2.4.1",
     "pydantic==2.14.1",
     "soccer-hub-logs",
     "structlog==26.1.0",
